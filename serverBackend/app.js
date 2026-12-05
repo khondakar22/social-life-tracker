@@ -34,8 +34,7 @@ var storage = multer.diskStorage({
 const upload = multer({ storage: storage });
 
 const app = express();
-mongoose.connect('mongodb://heroku_f0551vt9:clhjcdbngv8pc7ugqc1c5vsrh9@ds257848.mlab.com:57848/heroku_f0551vt9');
-// mongoose.connect('localhost:27017/social-life-tracker');
+mongoose.connect('localhost:27017/social-life-tracker');
 
 // view engine setup
 app.set('views', path.join(__dirname, 'views'));
