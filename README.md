@@ -42,8 +42,8 @@ This project uses Ionic 3.9.2, Angular 5.0.3, and Mongoose 4. Use a Node.js and 
 ### 1. Get the code
 
 ```bash
-git clone https://github.com/khondakar22/TK_Project_SocialLifeTracker.git
-cd TK_Project_SocialLifeTracker
+git clone https://github.com/khondakar22/social-life-tracker.git
+cd social-life-tracker
 ```
 
 ### 2. Configure and start the API
