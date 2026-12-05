@@ -48,7 +48,7 @@ cd TK_Project_SocialLifeTracker
 
 ### 2. Configure and start the API
 
-Start a local MongoDB instance. In `serverBackend/app.js`, set the active `mongoose.connect(...)` call to use your local database, for example `mongodb://127.0.0.1:27017/social-life-tracker`. From the repository root, run:
+Start a local MongoDB instance. The API connects to `mongodb://127.0.0.1:27017/social-life-tracker` by default. To use another database, set the `MONGODB_URI` environment variable in your shell or deployment settings. From the repository root, run:
 
 ```bash
 cd serverBackend
